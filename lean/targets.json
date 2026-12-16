@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-194623-6480-TotientCountingRatioLimitExists",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a951f5b078d620d92e30fc0b0cd4073e46361fc0d1672c233e4a29a5bca7089e",
+      "source": {
+        "revision": "ca83c9e584cd40c2bccd8c14caf1a21262262f3a",
+        "path": "README.md",
+        "sha256": "849484a0a5c843721e07c495b5c678e4180ddb1ce113f13e9792d1fc3d19d8f7",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Section 9, printed page 82 (PDF page 78), the paragraph defining the input-bounded totient count immediately after the dyadic counting question, first question, on existence of the limit.",
+        "prior_credit": "Erdős and Graham stated the two questions in the cited monograph. Thomas F. Bloom’s index reports that Erdős considered an infinite limit in his 1998 follow-up. Google DeepMind’s Formal Conjectures provides the earlier Lean formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a limit $L$ such that $\\lim_{x\\to+\\infty}q(x)/q^{\\prime}(x)=L$?\n\nThe limit is taken in the extended nonnegative reals $[0,+\\infty]$, where convergence to $+\\infty$ is allowed. A finite real limit would additionally require $L<+\\infty$.",
+          "title": "Existence of the totient counting ratio limit (Erdős Problem 417, part i)",
+          "value": "Fixes the distinction between bounding totient values and bounding their positive inputs, and makes the extended limit convention explicit."
+        },
+        "zh": {
+          "statement": "是否存在极限 $L$，使得 $\\lim_{x\\to+\\infty}q(x)/q^{\\prime}(x)=L$？\n\n极限取在扩展非负实数 $[0,+\\infty]$ 中，允许比值趋于 $+\\infty$。若要求有限实数极限，则还需满足 $L<+\\infty$。",
+          "title": "欧拉函数取值计数比的极限是否存在（埃尔德什第 417 题第一问）",
+          "value": "固定按值上界与按正整数输入上界进行计数的区别，并明确扩展实数极限的约定。"
+        }
+      }
+    }
+  }
 }
